@@ -277,6 +277,7 @@
         var reasons={};
 
         function add(id,score,reason){
+          if(!window.K12_PRODUCT_DATA || !window.K12_PRODUCT_DATA[id]) return;
           scores[id]=(scores[id]||0)+score;
           if(!reasons[id]) reasons[id]=[];
           if(reason && reasons[id].indexOf(reason)<0) reasons[id].push(reason);
@@ -341,9 +342,6 @@
         }
 
         if(cs.includes('Dijital Öğrenme Platformu')){
-          add('dijital-egitim',-3,'Mevcut dijital öğrenme platformu nedeniyle tekrar ihtiyacı düşük');
-          add('kisiye-ozel-soru-bankasi',2,'Mevcut dijital yapıyı kişiselleştirme');
-          add('sifir-hata',1,'Hata bazlı kişisel tekrar katmanı');
         }
 
         if(cs.includes('Öğretmen Gelişim Sistemi')){
@@ -370,7 +368,6 @@
           add('akademik-basari',2,'Mevcut koçluğa risk/müdahale katmanı ekleme');
         }
         if(leadState.needs.includes('Dijital Eğitim') && cs.includes('Dijital Öğrenme Platformu')){
-          add('kisiye-ozel-soru-bankasi',2,'Mevcut dijital platformu kişiselleştirme');
         }
         if(leadState.needs.includes('Öğretmen Gelişimi') && cs.includes('Öğretmen Gelişim Sistemi')){
           add('ogretmen-radari',2,'Mevcut gelişim sistemine ölçme katmanı');

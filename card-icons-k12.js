@@ -8,9 +8,6 @@
 
   var ICONS={
     'ölçme değerlendirme sistemi':svg('<path d="M4 19V9"></path><path d="M10 19V5"></path><path d="M16 19v-7"></path><path d="M3 19h18"></path><path d="M6 7l4-3 4 2 5-4"></path>'),
-    'sıfır hata kitapçığı':svg('<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H11v16H6.5A2.5 2.5 0 0 0 4 21.5z"></path><path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H13v16h4.5A2.5 2.5 0 0 1 20 21.5z"></path><path d="m8 11 1.5 1.5L12 10"></path>'),
-    'kişiye özel soru bankası':svg('<circle cx="12" cy="12" r="7"></circle><circle cx="12" cy="12" r="3"></circle><path d="M12 5V2"></path><path d="M19 12h3"></path><path d="M12 19v3"></path><path d="M5 12H2"></path>'),
-    'dijital eğitim destek sistemi':svg('<rect x="3" y="4" width="18" height="13" rx="2"></rect><path d="m10 8 5 2.5-5 2.5z"></path><path d="M8 21h8"></path><path d="M12 17v4"></path>'),
 
     'visiteen genel bakış':svg('<circle cx="8" cy="8" r="3"></circle><circle cx="16" cy="8" r="3"></circle><path d="M3 19c.8-3 2.6-5 5-5s4.2 2 5 5"></path><path d="M11 19c.8-3 2.6-5 5-5s4.2 2 5 5"></path>'),
     'kurumsal öğrenci gelişim yönetimi':svg('<path d="M4 19V12"></path><path d="M10 19V8"></path><path d="M16 19V4"></path><path d="M3 19h18"></path><path d="m5 9 4-3 3 2 6-5"></path>'),
