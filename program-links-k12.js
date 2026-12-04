@@ -1,8 +1,8 @@
 (function(){
   var products=[
     {names:['Future Days · 1–4. Sınıf','Future Days'],href:'/program-future-days.html',section:'program'},
-    {names:['InnoTeen · 5–8. Sınıf','InnoTeen'],href:'/program-innoteen.html',section:'program'},
-    {names:['InnoHub · 9–12. Sınıf','InnoHub'],href:'/program-innohub.html',section:'program'},
+    {names:['InnoTeen Ortaokul · 5–8. Sınıf','InnoTeen Ortaokul'],href:'/program-innoteen.html',section:'program'},
+    {names:['InnoTeen Lise · 9–12. Sınıf','InnoTeen Lise'],href:'/program-innohub.html',section:'program'},
     {names:['Sustaineer'],href:'/atolye-sustaineer.html',section:'workshop'},
     {names:['GenAISchool','GenAI School'],href:'/atolye-genaischool.html',section:'workshop',display:'GenAISchool'},
     {names:['AI Fusion Lab'],href:'/atolye-ai-fusion-lab.html',section:'workshop'},
