@@ -12,6 +12,7 @@
 
   function addMega(){
     var grid=document.querySelector('#mega .mega-grid');
+    if(grid && grid.hasAttribute('data-k12-menu-v3')) return;
     if(!grid || grid.querySelector('.k12-future-link')) return;
     grid.classList.add('k12-six-col');
     var col=document.createElement('div');
