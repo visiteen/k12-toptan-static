@@ -40,7 +40,7 @@
     family.className='catalog-family k12-yetkinlik-family';
     family.innerHTML='<div class="catalog-family-head"><div><span>04</span><h3>Yetkinlik ve Gelişim</h3></div><p>Programlar · Atölyeler · Seminerler</p></div>'+
       '<div class="catalog-grid">'+
-      '<a class="catalog-card k12-yetkinlik-card" href="#yetkinlik-programlari"><div class="catalog-top"><span>04</span><b>→</b></div><h3>Yetkinlik Geliştirme Programları</h3><p>Yaş düzeyine göre yapılandırılmış uzun dönemli gelişim programları.</p><div class="mini-list"><em>Future Days</em><em>InnoTeen</em><em>InnoHub</em></div></a>'+
+      '<a class="catalog-card k12-yetkinlik-card" href="#yetkinlik-programlari"><div class="catalog-top"><span>04</span><b>→</b></div><h3>Yetkinlik Geliştirme Programları</h3><p>Yaş düzeyine göre yapılandırılmış uzun dönemli gelişim programları.</p><div class="mini-list"><em>Future Days</em><em>InnoTeen Ortaokul</em><em>InnoTeen Lise</em></div></a>'+
       '<a class="catalog-card k12-yetkinlik-card" href="#yetkinlik-atolyeleri"><div class="catalog-top"><span>04</span><b>→</b></div><h3>Yetkinlik Geliştirme Atölyeleri</h3><p>Gelecek becerilerini deneyim ve üretim yoluyla geliştiren modüler çalışmalar.</p><div class="mini-list"><em>Sustaineer</em><em>GenAI School</em><em>AI Fusion Lab</em></div></a>'+
       '<a class="catalog-card k12-yetkinlik-card" href="#yetkinlik-seminerleri"><div class="catalog-top"><span>04</span><b>→</b></div><h3>Yetkinlik Geliştirme Seminerleri</h3><p>Farkındalık, yönelim ve gelişim odaklı yüksek etkili kısa formatlar.</p><div class="mini-list"><em>Future Talks</em><em>THub</em><em>JoHub</em><em>CoHub</em></div></a>'+
       '</div>';
@@ -57,8 +57,8 @@
     if(!products) return;
     var proof='<div class="k12-global-proof"><span>İngiltere Sertifikalı</span><span>15+ Ülke · 300+ Üniversite</span><span>BTM Desteği</span></div>';
     var programHtml=item('Future Days · 1–4. Sınıf','Keşif · Merak · Üretim · Geleceğe Hazırlık','')+
-      item('InnoTeen · 5–8. Sınıf','İnovasyon · Girişimcilik · Problem Çözme','')+
-      item('InnoHub · 9–12. Sınıf','Girişimcilik · Kariyer · Global Yetkinlik',proof);
+      item('InnoTeen Ortaokul · 5–8. Sınıf','İnovasyon · Girişimcilik · Problem Çözme','')+
+      item('InnoTeen Lise · 9–12. Sınıf','Girişimcilik · Kariyer · Global Yetkinlik',proof);
     var workshopNames=['Sustaineer','GenAI School','AI Fusion Lab','Character 24','VisiMot','New Age 8 Literacy Skills'];
     var seminarNames=['Basit Olan Mükemmeldir','Design the Future 7+8','Innoved Future Talks -1','Innoved Future Talks -2','THub (Target Hub)','JoHub (The Future of Jobs Hub)','CoHub (New Age Competencies Hub)','K.E.K. ile Sınava Hazırlık'];
     var workshopHtml=workshopNames.map(function(x){return item(x,'','');}).join('');
@@ -185,15 +185,15 @@
       card.style.borderColor='#fe6203';
       var focus=[];
       var none='Bu Alanda Henüz Sistematik Bir Çalışmamız Yok';
-      if(futurePractices.includes(none) || futurePractices.length===0) focus.push('Future Days / InnoTeen / InnoHub + Atölye + Seminer');
+      if(futurePractices.includes(none) || futurePractices.length===0) focus.push('Future Days / InnoTeen Ortaokul / InnoTeen Lise + Atölye + Seminer');
       if(futurePractices.includes('Yapay Zekâ / Teknoloji Atölyeleri')) focus.push('GenAI School + AI Fusion Lab');
-      if(futurePractices.includes('Kariyer & Gelecek Meslekleri Çalışmaları')) focus.push('InnoHub + JoHub');
-      if(futurePractices.includes('Girişimcilik & İnovasyon Programları')) focus.push('InnoTeen / InnoHub');
+      if(futurePractices.includes('Kariyer & Gelecek Meslekleri Çalışmaları')) focus.push('InnoTeen Lise + JoHub');
+      if(futurePractices.includes('Girişimcilik & İnovasyon Programları')) focus.push('InnoTeen Ortaokul / InnoTeen Lise');
       if(futurePractices.includes('Değerler / Karakter Gelişimi')) focus.push('Character 24');
       if(futurePractices.includes('Atölye / Workshop Çalışmaları') && !focus.length) focus.push('Sustaineer + New Age 8 Literacy Skills');
       if(futurePractices.includes('Seminer / Konferans Çalışmaları') && !focus.length) focus.push('Future Talks + THub + CoHub');
       var focusText=focus.length?'<p style="margin-top:10px"><b>Önerilen Odak:</b> '+focus.join(' · ')+'</p>':'';
-      card.innerHTML='<div class="rec-top"><strong>Yetkinlik ve Gelişim</strong><span class="rec-badge" style="background:#fff2e8;color:#c94e02">Ana Çözüm</span></div><p>Future Days, InnoTeen ve InnoHub programlarını; yetkinlik atölyeleri ve gelişim seminerleriyle kurum yapınıza göre bir araya getirir.</p>'+focusText+'<p style="color:#c94e02"><b>Neden:</b> Gelecek yetkinlikleri ve bütünsel öğrenci gelişimi ihtiyacı</p>';
+      card.innerHTML='<div class="rec-top"><strong>Yetkinlik ve Gelişim</strong><span class="rec-badge" style="background:#fff2e8;color:#c94e02">Ana Çözüm</span></div><p>Future Days, InnoTeen Ortaokul ve InnoTeen Lise programlarını; yetkinlik atölyeleri ve gelişim seminerleriyle kurum yapınıza göre bir araya getirir.</p>'+focusText+'<p style="color:#c94e02"><b>Neden:</b> Gelecek yetkinlikleri ve bütünsel öğrenci gelişimi ihtiyacı</p>';
       recommend.insertBefore(card,recommend.firstChild);
       var kpis=wb.querySelectorAll('.lead-kpi > div');
       if(kpis[2]){
