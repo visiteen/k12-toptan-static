@@ -19,8 +19,6 @@
     'maarif öğretmen akademisi':svg('<path d="m3 9 9-5 9 5-9 5z"></path><path d="M7 11.5V16c0 1.5 2.2 3 5 3s5-1.5 5-3v-4.5"></path><path d="M21 9v6"></path>'),
     'maarif öğretmen radarı':svg('<circle cx="12" cy="12" r="8"></circle><circle cx="12" cy="12" r="4"></circle><path d="M12 12l5-5"></path><path d="M12 4V2"></path><path d="M20 12h2"></path>'),
     'maarif gpt':svg('<path d="M9 4a3 3 0 0 1 6 0v1a3 3 0 0 1 2.5 4.6A3 3 0 0 1 17 15v1a3 3 0 0 1-5 2.2A3 3 0 0 1 7 16v-1a3 3 0 0 1-.5-5.4A3 3 0 0 1 9 5z"></path><path d="M12 5v14"></path><path d="M8 9h8"></path><path d="M8 15h8"></path>'),
-
-    'özdebir yayınları bölge bayiliği':svg('<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H11v16H6.5A2.5 2.5 0 0 0 4 21.5z"></path><path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H13v16h4.5A2.5 2.5 0 0 1 20 21.5z"></path>'),
     'paraf deneme grubu bölge bayiliği':svg('<path d="M6 3h9l4 4v14H6z"></path><path d="M15 3v5h5"></path><path d="M9 12h6"></path><path d="M9 16h6"></path>'),
     'kurumsal deneme grubu':svg('<path d="M5 5h9l4 4v10H5z"></path><path d="M14 5v5h5"></path><path d="M8 13h7"></path><path d="M8 16h5"></path><path d="M3 8H2v11h12"></path>'),
     'sınav ölçme değerlendirme':svg('<rect x="5" y="3" width="14" height="18" rx="2"></rect><path d="m8 9 2 2 4-4"></path><path d="M8 15h8"></path>'),

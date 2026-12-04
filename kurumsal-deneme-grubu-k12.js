@@ -2,36 +2,7 @@
   var MARK='k12-kurumsal-deneme-grubu-ready';
   var NEW_KEY='kurumsal-deneme-grubu';
 
-  var product={
-    name:'Kurumsal Deneme Grubu',
-    category:'Sınav & Operasyon',
-    tagline:'53 aktif yayın/seri, 236 farklı sınav seçeneği, 11 sınav düzeyi: kurumunuz için doğru denemeyi tek portföyden yönetin.',
-    summary:'K12 Kurumsal’ın 2026–2027 deneme portföyünde aktif fiyatlandırılan 53 yayın/seri; 5. sınıftan MSÜ’ye uzanan 11 sınav düzeyinde toplam 236 yayın × sınav seviyesi kombinasyonu sunar. Kurumlar, ihtiyaçlarına göre farklı yayın ve sınav düzeylerini tek tedarik ve operasyon yapısından planlayabilir.',
-    problems:[
-      'Deneme tedarikinin tek veya sınırlı sayıda yayına bağlı kalması',
-      'Sınıf ve sınav düzeyine göre alternatif yayınları tek noktada karşılaştıramama',
-      'Çoklu yayın sipariş, takvim ve teslimat süreçlerinin dağınık yürütülmesi',
-      'Deneme seçimi ile uygulama, ölçme ve analiz süreçlerinin birbirinden kopuk kalması'
-    ],
-    flow:['İhtiyaç','Sınıf / Sınav Düzeyi','Yayın / Seri Seçimi','Deneme Planı','Sipariş','Tedarik','Uygulama','Ölçme / Analiz'],
-    features:[
-      ['53 Aktif Yayın / Seri','2026–2027 fiyat portföyünde aktif olarak çalışılan deneme yayın ve serilerini tek yapı altında sunar.'],
-      ['236 Farklı Sınav Seçeneği','Yayın × sınıf/sınav seviyesi bazında toplam 236 aktif kombinasyonla geniş seçim alanı oluşturur.'],
-      ['11 Sınav Düzeyi','5, 6, 7, LGS, 9, 10, 11, 11 Maarif, TYT, AYT ve MSÜ düzeylerinde deneme portföyü sunar.'],
-      ['Seviye Bazlı Portföy','5. sınıf 26 · 6. sınıf 26 · 7. sınıf 26 · LGS 36 · 9. sınıf 12 · 10. sınıf 12 · 11. sınıf 12 · 11 Maarif 27 · TYT 29 · AYT 29 · MSÜ 1 seçenek.'],
-      ['Çoklu Yayın Planlama','Kurumun akademik hedefi, sınav takvimi ve öğrenci profiline göre farklı yayınları aynı deneme planında kullanmayı destekler.'],
-      ['Operasyon ve Analiz Bağlantısı','Seçilen denemeleri Kurumsal Deneme Takip Sistemi, Sınav Ölçme Değerlendirme ve XYS Analiz süreçlerine bağlar.']
-    ],
-    benefits:[
-      'Tek portföyden geniş yayın erişimi',
-      'Sınıf ve sınav düzeyine göre daha fazla alternatif',
-      'Çoklu yayınla esnek deneme takvimi',
-      'Tedarik ve teslimat planlama kolaylığı',
-      'Sınavdan ölçme ve analize bütünleşik süreç'
-    ],
-    users:['Okullar','Kurs Merkezleri','Zincir Eğitim Kurumları','Ölçme-Değerlendirme Birimleri','Akademik Koordinatörler'],
-    integrations:['Kurumsal Deneme Takip Sistemi','Sınav Ölçme Değerlendirme','XYS Analiz']
-  };
+  var product={"name":"Kurumsal Deneme Grubu","category":"Sınav & Operasyon","tagline":"94 yayınevi · 1.009 deneme · sınıf bazında 1.547 deneme.","summary":"2. sınıftan YKS, MSÜ ve YDT’ye kadar geniş deneme portföyü; sınıf ve seviye bazında kurumsal deneme seti planlama.","features":[["94 yayınevi","Geniş tedarik ağı."],["1.009 deneme","Seviye bazında portföy toplamı."],["1.547 deneme","Sınıf bazındaki toplam."],["Esnek set planı","Kurumun akademik hedefi ve sınav takvimine göre seçim."],["Merkezi operasyon","Sipariş, tedarik ve teslimat takibi."]],"flow":["İhtiyaç","Sınıf / sınav seviyesi","Deneme seçimi","Set ve takvim","Sipariş","Tedarik","Teslimat"],"benefits":["Geniş seçim alanı","Tek muhatap","Yıl boyu deneme planı"],"users":["Okullar","Kurs merkezleri","Zincir okullar","Ölçme-değerlendirme birimleri"],"problems":["Sınırlı yayın seçimi","Dağınık sipariş ve teslimat"],"integrations":[]};
 
   function updateData(){
     try{
@@ -46,7 +17,7 @@
         }
       }
       if(typeof recMeta!=='undefined' && recMeta){
-        recMeta.paraf=['Kurumsal Deneme Grubu','53 aktif yayın/seri ve 11 sınav düzeyinde 236 farklı yayın × sınav seviyesi seçeneğini tek portföyde sunar.'];
+        recMeta.paraf=['Kurumsal Deneme Grubu','94 yayınevi, 1.009 deneme ve sınıf bazında 1.547 deneme seçeneği.'];
       }
     }catch(e){}
   }
@@ -69,7 +40,7 @@
       if(h3){
         var p=el.querySelector('p');
         if(p && /Deneme tedarikini|Paraf/i.test(p.textContent)){
-          p.textContent='53 aktif yayın/seri ve 11 sınav düzeyinde 236 farklı deneme seçeneğini tek portföyden yönetin.';
+          p.textContent='94 yayınevi, 1.009 deneme ve sınıf bazında 1.547 deneme seçeneğini tek portföyde yönetin.';
         }
       }
     });
@@ -93,9 +64,9 @@
     var p=article.querySelector('p');
     var terms=article.querySelector('.terms');
     if(h3) h3.textContent='Kurumsal Deneme Grubu';
-    if(p) p.textContent='53 aktif yayın/seri ile 11 sınav düzeyinde 236 farklı yayın × sınav seviyesi seçeneğini tek kurumsal deneme portföyünde yönetin.';
+    if(p) p.textContent='94 yayınevi, 1.009 deneme ve sınıf bazında 1.547 deneme seçeneği.';
     if(terms && !terms.classList.contains('k12-deneme-stats')){
-      terms.innerHTML='<span class="k12-deneme-stat"><b>53</b> Aktif Yayın / Seri</span><span class="k12-deneme-stat"><b>236</b> Sınav Seçeneği</span><span class="k12-deneme-stat"><b>11</b> Sınav Düzeyi</span>';
+      terms.innerHTML='<span class="k12-deneme-stat"><b>94</b> Yayınevi</span><span class="k12-deneme-stat"><b>1.009</b> Deneme</span><span class="k12-deneme-stat"><b>1.547</b> Sınıf bazında</span>';
       terms.classList.add('k12-deneme-stats');
     }
   }

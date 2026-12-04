@@ -113,7 +113,7 @@
     markAnchors();
     var linked=0;
     products.forEach(function(p){if(makeClickable(p)) linked++;});
-    var target=location.hash && document.querySelector(location.hash);
+    var target=location.hash && !location.hash.startsWith('#product/') && document.getElementById(location.hash.slice(1));
     if(target && !target.dataset.k12HashScrolled){
       target.dataset.k12HashScrolled='1';
       setTimeout(function(){target.scrollIntoView({behavior:'smooth',block:'start'});},120);

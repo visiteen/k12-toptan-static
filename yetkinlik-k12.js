@@ -16,7 +16,7 @@
     grid.classList.add('k12-six-col');
     var col=document.createElement('div');
     col.className='mega-col k12-future-link';
-    col.innerHTML='<strong>04 · Yetkinlik & Gelecek</strong><a href="#yetkinlik-programlari">Gelişim Programları</a><a href="#yetkinlik-atolyeleri">Gelişim Atölyeleri</a><a href="#yetkinlik-seminerleri">Gelişim Seminerleri</a>';
+    col.innerHTML='<strong>04 · Yetkinlik & Gelişim</strong><a href="#yetkinlik-programlari">Gelişim Programları</a><a href="#yetkinlik-atolyeleri">Gelişim Atölyeleri</a><a href="#yetkinlik-seminerleri">Gelişim Seminerleri</a>';
     var feature=grid.querySelector('.feature-card');
     grid.insertBefore(col,feature||null);
   }
@@ -26,7 +26,7 @@
     if(!sub || sub.querySelector('[href="#yetkinlik-ve-gelecek"]')) return;
     var a=document.createElement('a');
     a.href='#yetkinlik-ve-gelecek';
-    a.textContent='Yetkinlik & Gelecek Gelişim';
+    a.textContent='Yetkinlik & Gelişim';
     sub.appendChild(a);
   }
 
@@ -34,10 +34,10 @@
     var wrap=document.querySelector('#products > .wrap');
     if(!wrap || wrap.querySelector('.k12-yetkinlik-family')) return;
     var intro=wrap.querySelector('.section-head p');
-    if(intro) intro.textContent='Dört ana sistem altında ölçme-değerlendirme, öğrenci gelişimi, öğretmen gelişimi, kurumsal sınav operasyonu ve gelecek yetkinlikleri çözümlerinin tamamı.';
+    if(intro) intro.textContent='Kurumsal tedarik, okul yönetimi, koçluk, öğretmen gelişimi, sınav operasyonu ve yetkinlik gelişimi çözümleri.';
     var family=document.createElement('section');
     family.className='catalog-family k12-yetkinlik-family';
-    family.innerHTML='<div class="catalog-family-head"><div><span>04</span><h3>Yetkinlik ve Gelecek Gelişim</h3></div><p>Programlar · Atölyeler · Seminerler</p></div>'+
+    family.innerHTML='<div class="catalog-family-head"><div><span>04</span><h3>Yetkinlik ve Gelişim</h3></div><p>Programlar · Atölyeler · Seminerler</p></div>'+
       '<div class="catalog-grid">'+
       '<a class="catalog-card k12-yetkinlik-card" href="#yetkinlik-programlari"><div class="catalog-top"><span>04</span><b>→</b></div><h3>Yetkinlik Geliştirme Programları</h3><p>Yaş düzeyine göre yapılandırılmış uzun dönemli gelişim programları.</p><div class="mini-list"><em>Future Days</em><em>InnoTeen</em><em>InnoHub</em></div></a>'+
       '<a class="catalog-card k12-yetkinlik-card" href="#yetkinlik-atolyeleri"><div class="catalog-top"><span>04</span><b>→</b></div><h3>Yetkinlik Geliştirme Atölyeleri</h3><p>Gelecek becerilerini deneyim ve üretim yoluyla geliştiren modüler çalışmalar.</p><div class="mini-list"><em>Sustaineer</em><em>GenAI School</em><em>AI Fusion Lab</em></div></a>'+
@@ -65,7 +65,7 @@
     var sec=document.createElement('section');
     sec.className='section k12-yetkinlik-detail';
     sec.id='yetkinlik-ve-gelecek';
-    sec.innerHTML='<div class="wrap"><div class="section-head"><div><div class="eyebrow">Yetkinlik & Gelecek Gelişim</div><h2>Akademik başarının ötesinde, geleceğe hazır bireyler.</h2></div><p>Öğrencilerin yaş düzeylerine ve gelişim ihtiyaçlarına göre yapılandırılmış program, atölye ve seminerlerden oluşan gelişim ekosistemi.</p></div>'+
+    sec.innerHTML='<div class="wrap"><div class="section-head"><div><div class="eyebrow">Yetkinlik & Gelişim</div><h2>Akademik başarının ötesinde, geleceğe hazır bireyler.</h2></div><p>Öğrencilerin yaş düzeylerine ve gelişim ihtiyaçlarına göre yapılandırılmış program, atölye ve seminerlerden oluşan gelişim ekosistemi.</p></div>'+
       '<div class="k12-yetkinlik-grid">'+
       '<article class="k12-yetkinlik-box" id="yetkinlik-programlari"><div class="num">01 · PROGRAMLAR</div><h3>Yetkinlik Geliştirme Programları</h3><p>Uzun dönemli, yaş grubuna göre yapılandırılmış gelişim programları.</p><div class="k12-yetkinlik-items">'+programHtml+'</div></article>'+
       '<article class="k12-yetkinlik-box" id="yetkinlik-atolyeleri"><div class="num">02 · ATÖLYELER</div><h3>Yetkinlik Geliştirme Atölyeleri</h3><p>Belirli bir yetkinliği deneyim, uygulama ve üretim yoluyla geliştiren çalışmalar.</p><div class="k12-yetkinlik-items">'+workshopHtml+'</div></article>'+
@@ -81,7 +81,7 @@
     for(var i=0;i<cols.length;i++){
       var h=cols[i].querySelector('h4');
       if(h && h.textContent.trim()==='Çözümler' && !cols[i].querySelector('[href="#yetkinlik-ve-gelecek"]')){
-        var a=document.createElement('a');a.href='#yetkinlik-ve-gelecek';a.textContent='Yetkinlik & Gelecek';cols[i].appendChild(a);break;
+        var a=document.createElement('a');a.href='#yetkinlik-ve-gelecek';a.textContent='Yetkinlik & Gelişim';cols[i].appendChild(a);break;
       }
     }
   }
@@ -101,7 +101,7 @@
 
   /* Solution Finder integration */
   var futureNeedSelected=false;
-  var FUTURE_NEED='Yetkinlik & Gelecek Gelişim';
+  var FUTURE_NEED='Yetkinlik & Gelişim';
   var futurePractices=[];
   var FUTURE_PRACTICES=[
     'Uzun Dönemli Öğrenci Gelişim Programı',
@@ -144,7 +144,7 @@
       var block=document.createElement('div');
       block.className='k12-future-practices';
       block.style.cssText='margin-top:22px;padding:20px;border:1px solid #ffd2b5;border-radius:16px;background:#fff8f3';
-      block.innerHTML='<div style="font-size:11px;font-weight:800;letter-spacing:.08em;color:#fe6203;margin-bottom:7px">YETKİNLİK & GELECEK GELİŞİM</div>'+
+      block.innerHTML='<div style="font-size:11px;font-weight:800;letter-spacing:.08em;color:#fe6203;margin-bottom:7px">YETKİNLİK & GELİŞİM</div>'+
         '<h4 style="margin:0 0 6px;color:var(--deep);font-size:18px">Mevcut Gelişim Uygulamaları</h4>'+
         '<p style="margin:0 0 14px;color:var(--muted);font-size:12px">Kurumunuzda öğrencilerin gelecek becerileri ve yetkinlik gelişimi için hâlihazırda hangi çalışmalar yürütülüyor?</p>'+
         '<div class="choices k12-future-practice-choices"></div>';
@@ -192,7 +192,7 @@
       if(futurePractices.includes('Atölye / Workshop Çalışmaları') && !focus.length) focus.push('Sustaineer + New Age 8 Literacy Skills');
       if(futurePractices.includes('Seminer / Konferans Çalışmaları') && !focus.length) focus.push('Future Talks + THub + CoHub');
       var focusText=focus.length?'<p style="margin-top:10px"><b>Önerilen Odak:</b> '+focus.join(' · ')+'</p>':'';
-      card.innerHTML='<div class="rec-top"><strong>Yetkinlik ve Gelecek Gelişim</strong><span class="rec-badge" style="background:#fff2e8;color:#c94e02">Ana Çözüm</span></div><p>Future Days, InnoTeen ve InnoHub programlarını; yetkinlik atölyeleri ve gelişim seminerleriyle kurum yapınıza göre bir araya getirir.</p>'+focusText+'<p style="color:#c94e02"><b>Neden:</b> Gelecek yetkinlikleri ve bütünsel öğrenci gelişimi ihtiyacı</p>';
+      card.innerHTML='<div class="rec-top"><strong>Yetkinlik ve Gelişim</strong><span class="rec-badge" style="background:#fff2e8;color:#c94e02">Ana Çözüm</span></div><p>Future Days, InnoTeen ve InnoHub programlarını; yetkinlik atölyeleri ve gelişim seminerleriyle kurum yapınıza göre bir araya getirir.</p>'+focusText+'<p style="color:#c94e02"><b>Neden:</b> Gelecek yetkinlikleri ve bütünsel öğrenci gelişimi ihtiyacı</p>';
       recommend.insertBefore(card,recommend.firstChild);
       var kpis=wb.querySelectorAll('.lead-kpi > div');
       if(kpis[2]){
@@ -208,7 +208,7 @@
     var note=document.getElementById('lead_note');
     if(note && futureNeedSelected && !note.dataset.futureTagged){
       note.dataset.futureTagged='1';
-      if(!note.value.trim()) note.placeholder='Yetkinlik & Gelecek Gelişim seçiminiz talebinize eklendi. Ek notunuz varsa yazabilirsiniz.';
+      if(!note.value.trim()) note.placeholder='Yetkinlik & Gelişim seçiminiz talebinize eklendi. Ek notunuz varsa yazabilirsiniz.';
     }
 
     /* Step 7: include it in the visible final recommendation summary */
@@ -220,7 +220,7 @@
         if(list){
           var line=document.createElement('div');
           line.className='summary-line k12-future-summary';
-          line.innerHTML='<span>K12 Kurumsal</span><b>Yetkinlik ve Gelecek Gelişim</b>';
+          line.innerHTML='<span>K12 Kurumsal</span><b>Yetkinlik ve Gelişim</b>';
           list.appendChild(line);
         }
       }
@@ -240,8 +240,8 @@
     if(e.target.closest && e.target.closest('#wizardNext') && futureNeedSelected){
       var sn=document.getElementById('leadSystemNote');
       if(sn && document.querySelector('.k12-future-practices') && futurePractices.length){
-        var tag='[Yetkinlik & Gelecek - Mevcut Uygulamalar: '+futurePractices.join(' | ')+']';
-        var base=sn.value.replace(/\n?\[Yetkinlik & Gelecek - Mevcut Uygulamalar:[^\]]*\]/g,'').trim();
+        var tag='[Yetkinlik & Gelişim - Mevcut Uygulamalar: '+futurePractices.join(' | ')+']';
+        var base=sn.value.replace(/\n?\[Yetkinlik & Gelişim - Mevcut Uygulamalar:[^\]]*\]/g,'').trim();
         sn.value=(base?base+'\n':'')+tag;
       }
     }
@@ -294,7 +294,6 @@
 
         /* Other institution: needs stay dominant, but create a neutral digital baseline */
         if(leadState.institutionType==='Diğer Eğitim Kurumu'){
-          add('xys-analiz',1,'Esnek kurumsal altyapı');
           add('visiteen',1,'Esnek kurumsal altyapı');
         }
 
@@ -303,7 +302,6 @@
         var campuses=parseInt(leadState.campusCount||'1',10)||1;
         if(students>=500){
           add('visiteen',2,'Kurum ölçeği');
-          add('xys-analiz',2,'Kurum ölçeği');
         }
         if(students>=1000 || campuses>1){
           add('akademik-basari',2,'Çoklu/ölçekli yönetim');
@@ -321,19 +319,16 @@
         if(cs.includes('Excel / Manuel Takip')){
           add('deneme-takip',3,'Manuel süreçlerin dijitalleşmesi');
           add('visiteen',2,'Manuel gelişim takibinin kurumsallaşması');
-          add('xys-analiz',1,'Verinin merkezi yapıya taşınması');
         }
 
         if(cs.includes('Farklı Ölçme-Değerlendirme Sistemi')){
           add('visiteen',3,'Mevcut ölçme verisini gelişim sürecine bağlama');
           add('akademik-basari',2,'Ölçme verisini müdahale yönetimine taşıma');
-          add('xys-analiz',1,'İleri analiz / veri derinleştirme');
           add('sinav-olcme',-2,'Mevcut ölçme altyapısı bulunduğu için tekrar ihtiyacı düşük');
         }
 
         if(cs.includes('Deneme / Sipariş Takip Sistemi')){
           add('deneme-takip',-3,'Mevcut deneme/sipariş sistemi nedeniyle tekrar ihtiyacı düşük');
-          add('xys-analiz',2,'Mevcut sınav operasyonunu analizle tamamlama');
           add('sinav-olcme',2,'Sınav verisini standartlaştırma');
           add('visiteen',1,'Sınav verisini gelişim yönetimine bağlama');
         }
@@ -341,14 +336,12 @@
         if(cs.includes('Koçluk / Öğrenci Takip Sistemi')){
           add('kurumsal-kocluk',-3,'Mevcut koçluk sistemi nedeniyle tekrar ihtiyacı düşük');
           add('ogrenci-gelisim',-2,'Mevcut öğrenci takip sistemi nedeniyle tekrar ihtiyacı düşük');
-          add('xys-analiz',2,'Koçluğu akademik veriyle besleme');
           add('akademik-basari',2,'Takibi risk ve müdahale yönetimine dönüştürme');
           add('visiteen',1,'Mevcut yapıyla kurumsal entegrasyon potansiyeli');
         }
 
         if(cs.includes('Dijital Öğrenme Platformu')){
           add('dijital-egitim',-3,'Mevcut dijital öğrenme platformu nedeniyle tekrar ihtiyacı düşük');
-          add('xys-analiz',2,'Dijital öğrenmeyi performans verisiyle yönlendirme');
           add('kisiye-ozel-soru-bankasi',2,'Mevcut dijital yapıyı kişiselleştirme');
           add('sifir-hata',1,'Hata bazlı kişisel tekrar katmanı');
         }
@@ -366,7 +359,6 @@
         }
 
         if(cs.includes('Henüz Sistem Kullanmıyoruz')){
-          add('xys-analiz',2,'Temel ölçme ve analiz altyapısı');
           add('visiteen',2,'Temel gelişim yönetimi altyapısı');
           if(leadState.needs.includes('Kurumsal Sınav & Deneme Operasyonu') || leadState.needs.includes('Yayın & Tedarik')){
             add('deneme-takip',2,'Temel sınav operasyon altyapısı');
@@ -375,19 +367,16 @@
 
         /* 5. Need-aware complement rules */
         if(leadState.needs.includes('Kurumsal Koçluk') && cs.includes('Koçluk / Öğrenci Takip Sistemi')){
-          add('xys-analiz',2,'Mevcut koçluğu veri temelli hale getirme');
           add('akademik-basari',2,'Mevcut koçluğa risk/müdahale katmanı ekleme');
         }
         if(leadState.needs.includes('Dijital Eğitim') && cs.includes('Dijital Öğrenme Platformu')){
           add('kisiye-ozel-soru-bankasi',2,'Mevcut dijital platformu kişiselleştirme');
-          add('xys-analiz',2,'İçerik kullanımını ölçme verisiyle yönlendirme');
         }
         if(leadState.needs.includes('Öğretmen Gelişimi') && cs.includes('Öğretmen Gelişim Sistemi')){
           add('ogretmen-radari',2,'Mevcut gelişim sistemine ölçme katmanı');
           add('maarif-gpt',2,'Mevcut gelişim sistemine uygulama/AI katmanı');
         }
         if(leadState.needs.includes('Ölçme & Analiz') && cs.includes('Farklı Ölçme-Değerlendirme Sistemi')){
-          add('xys-analiz',3,'Mevcut ölçme sisteminin ileri analizle güçlendirilmesi');
         }
 
         /* Do not allow negative totals to create misleading rankings */
@@ -400,8 +389,8 @@
           .sort(function(a,b){ return b[1]-a[1]; });
 
         if(!ranked.length){
-          ranked=[['xys-analiz',5],['visiteen',4],['deneme-takip',3]];
-          reasons['xys-analiz']=['Temel kurumsal altyapı'];
+          ranked=[['tedarik-yonetimi',5],['visiteen',4],['deneme-takip',3]];
+          reasons['tedarik-yonetimi']=['Temel kurumsal tedarik'];
           reasons['visiteen']=['Temel kurumsal altyapı'];
           reasons['deneme-takip']=['Temel operasyon altyapısı'];
         }
