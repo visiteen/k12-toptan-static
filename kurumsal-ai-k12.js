@@ -61,6 +61,7 @@
 
   function addMega(){
     var grid=document.querySelector('#mega .mega-grid');
+    if(grid && grid.hasAttribute('data-k12-menu-v3')) return;
     if(!grid || grid.querySelector('.k12-ai-mega')) return;
     var row=document.createElement('div');
     row.className='k12-ai-mega';
